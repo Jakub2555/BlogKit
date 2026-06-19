@@ -1,0 +1,12 @@
+{
+    "require": {
+        "guzzlehttp/psr7": "^2.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "blogkit\\controllers\\": "src/controllers/",
+            "blogkit\\views\\": "src/views/",
+            "blogkit\\core\\": "core/"
+        }
+    }
+}
