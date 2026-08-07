@@ -5,10 +5,9 @@ declare(strict_types = 1);
 ini_set('display_errors', 1);
 error_reporting(E_ALL);
 
-require dirname(__DIR__) . "/vendor/autoload.php";
+require __DIR__ . "/src/vendor/autoload.php";
 
 use GuzzleHttp\Psr7\ServerRequest;
-
 use blogkit\core\Router;
 
 $request = ServerRequest::fromGlobals();

@@ -1,12 +1,15 @@
 {
+    "config": {
+        "vendor-dir": "src/vendor"
+    },
     "require": {
         "guzzlehttp/psr7": "^2.10"
     },
     "autoload": {
         "psr-4": {
-            "blogkit\\controllers\\": "src/controllers/",
-            "blogkit\\views\\": "src/views/",
-            "blogkit\\core\\": "core/"
+            "blogkit\\controllers\\": "src/blogkit/controllers/",
+            "blogkit\\views\\": "src/blogkit/views/",
+            "blogkit\\core\\": "src/blogkit/"
         }
     }
 }

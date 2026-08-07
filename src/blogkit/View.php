@@ -12,9 +12,9 @@ class View
     public static function render(string $name, int $status = 200, array $data = []) : ResponseInterface
     {
         $path = str_replace(':', '/', $name) . '.php';
-        $file = dirname(__DIR__) . '/src/views/' . $path;
+        $file = __DIR__ . '/views/' . $path;
 
-        if (!file_exists($file)) 
+        if (!file_exists($file))
             return new Response(500, [], "View not found: $name");
 
         extract($data, EXTR_SKIP);

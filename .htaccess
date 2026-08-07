@@ -1,6 +1,9 @@
 RewriteEngine On
 
+ErrorDocument 403 /index.php
+
+RewriteRule ^src(/|$) - [F,L]
+
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-
 RewriteRule ^ index.php [QSA,L]

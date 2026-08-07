@@ -14,9 +14,9 @@ class PostController extends BaseController
 {
     public function onGET(array $params, $request) : ResponseInterface
     {
-        $postId = $params['id'];
+        $postId = filter_var($params['id'], FILTER_VALIDATE_INT);
 
-        if ($postId >= count(Content::$posts))
+        if (!isset(Content::$posts[$postId]) || $postId < 0 || $postId === false)
             return View::render("errors:404", 404);
 
         $postData = Content::$posts[$postId];
