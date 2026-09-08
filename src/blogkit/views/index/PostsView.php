@@ -32,7 +32,7 @@ use blogkit\core\Content;
                 <a href="/post/<?= $id ?>">
                     <?= htmlspecialchars($post['date']) ?>
                     / 
-                    <?= htmlspecialchars($post['name']) ?>
+                    <?= htmlspecialchars($post['title']) ?>
                 </a><br>
             <?php endforeach; ?>
         </div>

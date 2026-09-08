@@ -13,16 +13,22 @@ BlogKit is a lightweight blog and personal website template/framework built prim
 
 ### Creating Posts
 
-- Blog posts are written in HTML.
-- Add new posts to the `src/posts/` directory.
+- Blog posts are written in **Markdown**.
+- Add new posts to the `posts_builder/posts/` directory.
+- Every post must include a header with the following fields:
+  - `?version:`
+  - `?title:`
+  - `?date:`
+  - `?tags:`
+- When updating an existing post, increment the `version` number. For example, `?version:1` becomes `?version:2`.
+- After adding or updating posts, run `php BuildPosts.php`.
 
-### Adding Content
+### Changing name
 
-- To register a new post, extend the posts array in `Content.php`.
-- You can also update the site author information in the same file.
-- `Content.php` is located in the `core/` directory.
+- You can change the username in `src/blogkit/Content.php`
 
 ## Dependencies
 
 - [Highlight.js](https://highlightjs.org/) — Syntax highlighting for code blocks.
 - [guzzlehttp/psr7](https://packagist.org/packages/guzzlehttp/psr7) — PSR-7 HTTP message implementation.
+- [erusev/parsedown](https://github.com/erusev/parsedown) — Markdown parser
